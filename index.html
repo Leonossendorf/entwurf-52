@@ -10,7 +10,7 @@
 <link rel="icon" href="img/zeichen.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/seite.css?v=20261216-1453">
+<link rel="stylesheet" href="css/seite.css?v=20261216-1519">
 <script>document.documentElement.classList.add('js');try{var e=JSON.parse(localStorage.getItem('niss-hilfen')||'{}');for(var k in e){if(e[k])document.documentElement.classList.add(k)}}catch(_){}</script>
 </head>
 <body>
@@ -95,10 +95,16 @@
         <span class="weg__text"><strong>Termin anfragen</strong><span>oder einen Termin absagen</span></span>
         <span class="weg__pfeil" aria-hidden="true"></span></button></li>
     </ul>
-    <p class="wege__mehr">
-      <button type="button" class="strich-link" data-oeffne="rueckruf">Rückruf erbitten</button>
-      <button type="button" class="strich-link" data-oeffne="pflege">Für Pflegeheime und Pflegedienste</button>
-    </p>
+    <ul class="wege wege--hell">
+      <li><button type="button" class="weg" data-oeffne="rueckruf">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9.5 5h4l2 5-2.6 1.8a13 13 0 0 0 7.3 7.3L22 16.5l5 2v4a3 3 0 0 1-3 3A20 20 0 0 1 6.5 8a3 3 0 0 1 3-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M20 4.5v6h6M20 10.5l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="weg__text"><strong>Rückruf erbitten</strong><span>Die Praxis ruft Sie zurück, etwa zu einem Befund</span></span>
+        <span class="weg__pfeil" aria-hidden="true"></span></button></li>
+      <li><button type="button" class="weg" data-oeffne="pflege">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10M7.5 12.5V27h17V12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 23.5s-5-3-5-6.3a2.6 2.6 0 0 1 5-1.1 2.6 2.6 0 0 1 5 1.1c0 3.3-5 6.3-5 6.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span class="weg__text"><strong>Für Pflegeheime und Pflegedienste</strong><span>Rezepte, Verordnungen und Hausbesuche anfragen</span></span>
+        <span class="weg__pfeil" aria-hidden="true"></span></button></li>
+    </ul>
   </div>
 </section>
 
@@ -121,11 +127,14 @@
       </dl>
     </div>
 
-    <ul class="merke" data-ein>
-      <li><strong>Donnerstags bis 19 Uhr.</strong> Für alle, die tagsüber arbeiten.</li>
-      <li><strong>Akut krank?</strong> Bitte rufen Sie so früh wie möglich an, damit wir Sie möglichst noch am selben Tag in unsere Akutsprechstunde einplanen können: <a href="tel:+4959716051">05971&nbsp;6051</a>.</li>
-      <li><strong>Sie können nicht kommen?</strong> Sagen Sie Ihren Termin bitte rechtzeitig ab. <button type="button" class="text-link" data-oeffne="termin" data-art="absagen">Termin hier absagen</button></li>
-    </ul>
+    <div class="hinweise" data-ein>
+      <h3 class="hinweise__titel">Gut zu wissen</h3>
+      <ul class="merke">
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 9.5V16l4.5 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><p><strong>Donnerstags bis 19 Uhr.</strong> Für alle, die tagsüber arbeiten.</p></li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9.5 5h4l2 5-2.6 1.8a13 13 0 0 0 7.3 7.3L22 16.5l5 2v4a3 3 0 0 1-3 3A20 20 0 0 1 6.5 8a3 3 0 0 1 3-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><p><strong>Akut krank?</strong> Bitte rufen Sie so früh wie möglich an, damit wir Sie möglichst noch am selben Tag in unsere Akutsprechstunde einplanen können: <a href="tel:+4959716051">05971&nbsp;6051</a>.</p></li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="7" width="24" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 13h24M11 4v6m10-6v6M13 17.5l6 6m0-6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><p><strong>Sie können nicht kommen?</strong> Sagen Sie Ihren Termin bitte rechtzeitig ab. <button type="button" class="text-link" data-oeffne="termin" data-art="absagen">Termin hier absagen</button></p></li>
+      </ul>
+    </div>
 
     <div class="notfall" data-ein>
       <h3 id="notfall-titel">Praxis geschlossen und es ist dringend?</h3>
@@ -530,7 +539,7 @@
   </div>
 </dialog>
 
-<script>window.STAND='20261216-1453';</script>
-<script src="js/seite.js?v=20261216-1453" defer></script>
+<script>window.STAND='20261216-1519';</script>
+<script src="js/seite.js?v=20261216-1519" defer></script>
 </body>
 </html>

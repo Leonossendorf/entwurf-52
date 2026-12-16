@@ -43,7 +43,7 @@
     var o = ostern(j), heute = Date.UTC(j, m - 1, t), tage = Math.round((heute - o.getTime()) / 864e5);
     return { '-2': 'Karfreitag', '1': 'Ostermontag', '39': 'Christi Himmelfahrt', '50': 'Pfingstmontag', '60': 'Fronleichnam' }[String(tage)] || '';
   }
-  function uhr(min) { var h = Math.floor(min / 60), m = min % 60; return h + (m ? ':' + (m < 10 ? '0' : '') + m : '') + ' Uhr'; }
+  function uhr(min) { var h = Math.floor(min / 60), m = min % 60; return h + (m ? ':' + (m < 10 ? '0' : '') + m : '') + '\u00a0Uhr'; }
   function bloecke(b) { return (b.wt <= 5 && !feiertag(b.j, b.m, b.t)) ? ZEITEN[b.wt] : []; }
 
   function lage() {
